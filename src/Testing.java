@@ -15,8 +15,8 @@ public class Testing {
 		System.out.println(driver.getCurrentUrl());
 		String expmsg="Hello, World!";
 		String actmsg=driver.findElement(By.xpath("html/body")).getText();
-		System.out.println("Expected Message : "+expmsg);
-		System.out.println("Actual Message   : "+actmsg);
+		System.out.println("Expected Message is : "+expmsg);
+		System.out.println("Actual Message  is : "+actmsg);
 		if(expmsg.equals(actmsg))
 		{
 			System.out.println("Testing has Passed");
